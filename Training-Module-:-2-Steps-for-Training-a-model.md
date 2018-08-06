@@ -19,7 +19,7 @@ This is the overall gist for defining the model and getting ready for training.
 Once the model architecture is defined, we have to configure the **training_manager.py** script for training. More information for the configuration of the training_manager could be found [here](https://docs.google.com/document/d/1brFB400sxZEeL3uH9lQcU1wAywkUVu37zHw90g65qis/edit?usp=sharing).
 
 Once the script is configured we are ready for launching the training. First, we have to navigate here:  
-`cd /home/abhinav/Desktop/HAhRD/GSOC18/`  
+`cd HAhRD/GSOC18/`  
 
 Now we can launch the training as follows:  
 `python training_manager.py --mode=train --dataset_directory=path_to_the_dataset_directory`  
@@ -32,46 +32,46 @@ This will initiate the training and save the following things in the current dir
 4. timeline (chrome trace for seeing the computation)
 
 You can check out these files here:  
-`cd /home/abhinav/Desktop/HAhRD/GSOC18/tmp/run_number` you have to give the run number as configured in training_manager.
+`cd HAhRD/GSOC18/tmp/run_number` you have to give the run number as configured in training_manager.
 
 ## Step 3: (Optional) Making Inference
 Now after the training is done, we could see the accuracy of the model and make **save the necessary files for the
 visualization.**
 
 For doing so first navigate to the same directory here:  
-`cd /home/abhinav/Desktop/HAhRD/GSOC18/` 
+`cd HAhRD/GSOC18/` 
 
 Now we can launch the inference by:  
 `python training_manager.py --mode=infer --dataset_directory=path_of_dataset_direcotry`
 
 This will print out the accuracy of the model on both the training and validation dataset.  
 Additionally, it will also save the label and prediction of the model for visualization in the same **tmp/run_number** directory. You could navigate to this directory by:  
-`cd /home/abhinav/Desktop/HAhRD/GSOC18/tmp/run_number/results`
+`cd HAhRD/GSOC18/tmp/run_number/results`
 
 ## Step 4: Result Visualization
 Now, after training, we need to make the visualization of the training statistics along with the input and other special visualization. For doing so,
 
 First, navigate the same directory:  
-`cd /home/abhinav/Desktop/HAhRD/GSOC18/` 
+`cd HAhRD/GSOC18/` 
 
 Then we could one by one see all the visualizations:
 1. **Prediction Visualization:**  
-This will include the training statistics like the error histogram, profile histogram and prediction-label histograms.
+This will include the training statistics like the error histogram, profile histogram, and prediction-label histograms.
 
     We can visualize this by:  
     `python training_manager.py --mode=pred_viz`
 
 2. **Visualizing the Saliency/Gradient map:**  
-This will give additional insight into the training process by give the sense of what the Deep Learning model is wathching to make prediciton. But first we have to generate this map by calling this:  
+This will give additional insight into the training process by giving the sense of what the Deep Learning model is watching to make predictions. But first we have to generate this map by calling this:  
 `python training_manager.py --mode=map_gen` 
  
-    After this we could visualize this map by:  
+    After this, we could visualize this map by:  
     `python training_manager --mode=map_viz`  
-    This will plot first the layer wise gradient profile, then the visualization of the saliency map.
+    This will plot first the layer-wise gradient profile, then the visualization of the saliency map.
     Enjoy the view with this insight then !!
 
 
-Thats all the functionaly available right now in the Software Pipeline.
+That's all the functionality available right now in the Software Pipeline.
 
 
 
