@@ -14,7 +14,7 @@ The meaning of the arguments are:
 2. **input_geometry**: the location of the geometry file
 3. **edge_length**: the edge length of the square cells in the square grid interpolation
 
-After the completion, it will save the interpolation coefficient of each layer of detector (currently 40) in the same directory. Check the files at:
+After the completion, it will save the interpolation coefficient of each layer of detector (currently 40) in the same directory. Check the files at:  
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/sq_cells_data`
 
 ## Task 2
