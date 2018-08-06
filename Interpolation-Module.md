@@ -40,7 +40,8 @@ The meaning of the arguments are:
 The interpolation takes a while, you might want to grab a mug of coffee. After the completion of the interpolation, the dataset will be saved in the same directory. You could check them here at:  
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/image_data`
 
-After completion of these two tasks, you are ready for training the Machine Learning Model. Happy Training !!
+After completion of these two tasks, you are ready for training the Machine Learning Model.  
+Happy Training !!
 
 
 
