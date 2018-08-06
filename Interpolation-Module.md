@@ -14,9 +14,28 @@ The meaning of the arguments are:
 2. **input_geometry**: the location of the geometry file
 3. **edge_length**: the edge length of the square cells in the square grid interpolation
 
-After the completion, it will save the interpolation coefficient of each layer of detector (currently 40) in the same directory. Check the files at:  
+After the completion, it will save the interpolation coefficient of each layer of the detector (currently 40) in the same directory. Check the files at:  
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/sq_cells_data`
 
-## Task 2
+## Task 2: Hit-Image Generation from event file for Training
+Now, after we have completed the calculation of the interpolation coefficients we can use them to make the interpolation of energy-hits on the hexagonal geometry of detecotr to the square grid for furthur Training Pipeline.
+
+To perform this task again first navigate to this folder:  
+`cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/`
+
+Now we could start the dataset generation process again from the **main.py** script in following way:  
+`python main.py --mode=dataset_gen   
+                --data_file=location_of_event_root_file 
+                --data_file_no=a_unique_number  
+                --event_start_no=0  
+                --event_stride=upto_end`
+
+The meaning of the arguments are:  
+1. **mode**: to specify that we are in dataset_generation mode  
+2. **data_file**: the location of the event root file  
+3. **data_file_no**: a unique number to label the datset. Preferebly the number on the event_file  
+4. **event_start_no**: the event in the file from where we want to start. Useful when file is big and we have to preocess in batches.  
+5. **event_stride**: the number of events from the event_start_no we will process
+
 
 
