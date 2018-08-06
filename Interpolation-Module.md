@@ -18,12 +18,12 @@ After the completion, it will save the interpolation coefficient of each layer o
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/sq_cells_data`
 
 ## Task 2: Hit-Image Generation from event file for Training
-Now, after we have completed the calculation of the interpolation coefficients we can use them to make the interpolation of energy-hits on the hexagonal geometry of detecotr to the square grid for furthur Training Pipeline.
+Now, after we have completed the calculation of the interpolation coefficients we can use them to make the interpolation of energy-hits on the hexagonal geometry of detector to the square grid for further Training Pipeline.
 
 To perform this task again first navigate to this folder:  
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/`
 
-Now we could start the dataset generation process again from the **main.py** script in following way:  
+Now we could start the dataset generation process again from the **main.py** script in the following way:  
 `python main.py --mode=dataset_gen   
                 --data_file=location_of_event_root_file 
                 --data_file_no=a_unique_number  
@@ -33,9 +33,14 @@ Now we could start the dataset generation process again from the **main.py** scr
 The meaning of the arguments are:  
 1. **mode**: to specify that we are in dataset_generation mode  
 2. **data_file**: the location of the event root file  
-3. **data_file_no**: a unique number to label the datset. Preferebly the number on the event_file  
-4. **event_start_no**: the event in the file from where we want to start. Useful when file is big and we have to preocess in batches.  
-5. **event_stride**: the number of events from the event_start_no we will process
+3. **data_file_no**: a unique number to label the dataset. Preferably the number on the event_file  
+4. **event_start_no**: the event in the file from where we want to start. Useful when the file is big and we have to process in batches.  
+5. **event_stride**: the number of events from the event_start_no we will process  
+
+The interpolation takes a while, you might want to grab a mug of coffee. After the completion of the interpolation, the dataset will be saved in the same directory. You could check them here at:  
+`cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/image_data`
+
+After completion of these two tasks, you are ready for training the Machine Learning Model. Happy Training !!
 
 
 
