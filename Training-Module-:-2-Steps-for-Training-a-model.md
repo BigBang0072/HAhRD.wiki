@@ -34,6 +34,9 @@ This will initiate the training and save the following things in the current dir
 You can check out these files here:  
 `cd HAhRD/GSOC18/tmp/run_number` you have to give the run number as configured in training_manager.
 
+If you want to see the tensorboard visualization of the training session run:  
+`tensorboard --logdir=HAhRD/GSOC18/tmp/hgcal/run_number/` i.e give the path to the run folder.
+
 ## Step 3: (Optional) Making Inference
 Now after the training is done, we could see the accuracy of the model and make **save the necessary files for the
 visualization.**
@@ -45,8 +48,8 @@ Now we can launch the inference by:
 `python training_manager.py --mode=infer --dataset_directory=path_of_dataset_direcotry`
 
 This will print out the accuracy of the model on both the training and validation dataset.  
-Additionally, it will also save the label and prediction of the model for visualization in the same **tmp/run_number** directory. You could navigate to this directory by:  
-`cd HAhRD/GSOC18/tmp/run_number/results`
+Additionally, it will also save the label and prediction of the model for visualization in the same **tmp/hgcal/run_number** directory. You could navigate to this directory by:  
+`cd HAhRD/GSOC18/tmp/hgcal/run_number/results`
 
 ## Step 4: Result Visualization
 Now, after training, we need to make the visualization of the training statistics along with the input and other special visualization. For doing so,
