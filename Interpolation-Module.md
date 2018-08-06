@@ -4,4 +4,14 @@ geometry (grid of square cells) so that it could be adapted by any deep learning
 interpolation/mapping coefficient from the Hexagonal Geometry of Cell to Square Grid Geometry of the cells.
 
 To perform this task, first of all, navigate to the project folder:  
-`cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/`
+`cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/`  
+
+Then call the **main.py** script with the following command line argument to start interpolation:  
+`python main.py --mode=coef_gen --input_geometry=location_of_file --edge_length=0.7`  
+
+The meaning of the arguments are:
+1. **mode**: for specifying if we are generating coef or not
+2. **input_geometry**: the location of the geometry file
+3. **edge_length**: the edge length of the square cells in the square grid interpolation
+
+
