@@ -45,10 +45,33 @@ Now we can launch the inference by:
 `python training_manager.py --mode=infer --dataset_directory=path_of_dataset_direcotry`
 
 This will print out the accuracy of the model on both the training and validation dataset.  
-Additionaly, it will also save the label and prediction of the model for visualization in the same **tmp/run_number** directory. You could navigate to this directory by:  
+Additionally, it will also save the label and prediction of the model for visualization in the same **tmp/run_number** directory. You could navigate to this directory by:  
 `cd /home/abhinav/Desktop/HAhRD/GSOC18/tmp/run_number/results`
 
+## Step 4: Result Visualization
+Now, after training, we need to make the visualization of the training statistics along with the input and other special visualization. For doing so,
 
+First, navigate the same directory:  
+`cd /home/abhinav/Desktop/HAhRD/GSOC18/` 
+
+Then we could one by one see all the visualizations:
+1. **Prediction Visualization:**  
+This will include the training statistics like the error histogram, profile histogram and prediction-label histograms.
+
+    We can visualize this by:  
+    `python training_manager.py --mode=pred_viz`
+
+2. **Visualizing the Saliency/Gradient map:**  
+This will give additional insight into the training process by give the sense of what the Deep Learning model is wathching to make prediciton. But first we have to generate this map by calling this:  
+`python training_manager.py --mode=map_gen` 
+ 
+    After this we could visualize this map by:  
+    `python training_manager --mode=map_viz`  
+    This will plot first the layer wise gradient profile, then the visualization of the saliency map.
+    Enjoy the view with this insight then !!
+
+
+Thats all the functionaly available right now in the Software Pipeline.
 
 
 
