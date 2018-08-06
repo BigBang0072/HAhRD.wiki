@@ -32,7 +32,7 @@ This will initiate the training and save the following things in the current dir
 4. timeline (chrome trace for seeing the computation)
 
 You can check out these files here:  
-`cd HAhRD/GSOC18/tmp/run_number` you have to give the run number as configured in training_manager.
+`cd HAhRD/GSOC18/tmp/hgcal/run_number` you have to give the run number as configured in training_manager.
 
 If you want to see the tensorboard visualization of the training session run:  
 `tensorboard --logdir=HAhRD/GSOC18/tmp/hgcal/run_number/` i.e give the path to the run folder.
