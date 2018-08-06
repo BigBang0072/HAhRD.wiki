@@ -35,7 +35,7 @@ The meaning of the arguments are:
 2. **data_file**: the location of the event root file  
 3. **data_file_no**: a unique number to label the dataset. Preferably the number on the event_file  
 4. **event_start_no**: the event in the file from where we want to start. Useful when the file is big and we have to process in batches.  
-5. **event_stride**: the number of events from the event_start_no we will process  
+5. **event_stride**: the number of events from the event_start_no we will process. Also, we could give upto_end to interpolate till the end of the event file.
 
 The interpolation takes a while, you might want to grab a mug of coffee. After the completion of the interpolation, the dataset will be saved in the same directory. You could check them here at:  
 `cd HAhRD/GSOC18/GeometryUtilities-master/interpolation/image_data`
