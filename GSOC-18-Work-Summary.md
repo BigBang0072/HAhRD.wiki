@@ -1,7 +1,6 @@
-It has been a very exciting journey to be a part of GSOC-2018, working for CERN on my favorite subjects  
-Convolutional Neural Networks and Event Reconstruction in Particle Physics.  
-The main goal of this project was to develop a software pipeline for the full Event Reconstruction Task,  
-which could be easily used as another tool by Physicist for this task.  
+It has been a very exciting journey to be a part of GSOC-2018, working for CERN on my favorite subjects Convolutional Neural Networks and Event Reconstruction in Particle Physics.  
+The main goal of this project was to develop a software pipeline for the full Event Reconstruction Task,
+which could be easily used as another tool by Physicist for this task.
 
 This task was divided into smaller modules to help the overall development process. They included:
 
