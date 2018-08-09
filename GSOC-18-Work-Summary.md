@@ -1,13 +1,24 @@
+## Introduction
 It has been a very exciting journey to be a part of GSOC-2018, working for CERN on my favorite subjects Convolutional Neural Networks and Event Reconstruction in Particle Physics.  
 The main goal of this project was to develop a software pipeline for the full Event Reconstruction Task,
 which could be easily used as another tool by Physicist for this task.
 
+## Commit Summary
+The full commit summary can be seen here on the final pull request in HAhRD repository:
+1. https://github.com/grasseau/HAhRD/pull/10/commits
+
+## Experience Log
+In this log, I have tried to compile all the difficulties and the challenges faced during the coding
+phase and all the solution and workaround I found.
+Hope you will like it.
+[Experience Log: currently in Google drive.](https://docs.google.com/document/d/1rUC3jZLJnSAf4huCgdwQ8quANokDOirGtR1xmZO55Mg/edit?usp=sharing)
+
+***
+
 This task was divided into smaller modules to help the overall development process. You could see the overall development and the File Organization in the following documentation:  
 [File Organization: currently on Drive. We have to move it to repository](https://docs.google.com/document/d/1tlqRG2Mx7Mxu95XPSb4MFohzfg9iXXZEDrYJicvNS2c/edit?usp=sharing)
 
-***
-***
-## Interpolation Module
+## 1. Interpolation Module
 #### Code
 The main aim of this module was to provide the functionality for the interpolation of events/"hit-image" from the Hexagonal Geometry of the CMS detector to a square grid compatible which any deep learning framework.
 This was covered in the following two pull requests:  
@@ -25,7 +36,7 @@ A quick start guide is present here for using the Interpolation Module:
 ***
 ***
 
-## CNN Module
+## 2. CNN Module
 #### Module Information
 Now, after our "image" of the events from the detector was ready for Input to the Deep Learning Pipeline, development of CNN Modules was necessary.  
 For this task, Tesnsorflow was chosen as the deep learning framework for all the further development. Since we were planning for the muti-GPU training platform, hence the development was based on the following strategy:  
@@ -45,7 +56,8 @@ The development of this module is covered in the following pull request.
 1. https://github.com/grasseau/HAhRD/pull/6
 
 #### Documentation
-Here is the Quick Start guide for starting the training.https://github.com/BigBang0072/HAhRD/wiki/Training-Module-:-2-Steps-for-Training-a-model  
+Here is the Quick Start guide for starting the training.  
+https://github.com/BigBang0072/HAhRD/wiki/Training-Module-:-2-Steps-for-Training-a-model  
 
 Now, for developing the full CNN model, follow the Guide here:
 [CNN Model Creation Guide: Currently on Google Drive](https://docs.google.com/document/d/15kUhdNZafZqZLSpoaGEVbbtMpnerSSBGaQNO_sNEpcw/edit?usp=sharing)
@@ -54,7 +66,7 @@ Now, for developing the full CNN model, follow the Guide here:
 
 ***
 ***
-## Visualization Module
+## 3. Visualization Module
 #### Code
 This included the visualization of the 3D input data and an addition of the training summaries and histograms to the tensorboard to keep track of learning. Later, Saliency Maps were also included in this module for visualizing the Learning Process in CNN.
 The development of this module is covered in the following pull requests 
@@ -63,7 +75,7 @@ The development of this module is covered in the following pull requests
 
 ***
 ***
-## IO Optimization
+## 4. IO Optimization
 #### Code
 Also, later optimization was made to the slow performing IO-Pipeline, using the tips from the tensorflow website on the IO optimization process.
 This is covered in the following pull request.  
@@ -71,14 +83,23 @@ This is covered in the following pull request.
 
 ***
 ***
-## Training and Interface Cleaninig
+## 5. Training and Interface Cleaning
 #### Code
 Finally, after testing on the smaller dataset and with a lot of iteration on trying on different CNN architecture, we went on for full-scale training on the dataset containing ~400,000 training images and ~20000 images for validation purpose. The final interface simplification of the overall Repository was made in this pull request:  
-https://github.com/grasseau/HAhRD/pull/9
+1. https://github.com/grasseau/HAhRD/pull/9
 #### Documentation
 The documentation for using the Current Training Manager Interface is here:
-[Training Manager Configuration Guide :Currently in google drive](https://docs.google.com/document/d/15FbBn5jXr8jz0DnRyTM_fp23HDtfMVOqwqxthH-aELE/edit?usp=sharing)
+[Training Manager Configuration Guide: Currently in google drive](https://docs.google.com/document/d/15FbBn5jXr8jz0DnRyTM_fp23HDtfMVOqwqxthH-aELE/edit?usp=sharing)
 
 ***
 ***
-## RNN/LSTM Module
+## 6. RNN/LSTM Module
+#### Code
+The shower jets of the particle in the detector can be seen as a time evolution of trajectory. This module was added to capture this time-information in the shower jets in the detector image. 
+
+This is added in the following pull request:
+1. https://github.com/grasseau/HAhRD/pull/10
+
+#### Documentation
+You can find the guide to make an RNN model in current framework using the following documentation
+[RNN Model Quick Start Guide: Currently in Google Drive](https://docs.google.com/document/d/1NYvHvY1AemNHVnChnjrPOtDKoQkxzqTEawpUaaVZjDE/edit?usp=sharing)
