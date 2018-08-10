@@ -1,5 +1,6 @@
 ## Step 1: Defining the Model
-Before running any training, we have to define the model architecture (obviously !, unless we want to use a pre-written model, in that case, jump directly to Step 2). For defining the model we have to use the special layers (both CNN and RNN) defined in CNN_Module. Read the full documentation for that purpose [here](https://docs.google.com/document/d/1brFB400sxZEeL3uH9lQcU1wAywkUVu37zHw90g65qis/edit?usp=sharing).
+Before running any training, we have to define the model architecture (obviously !, unless we want to use a pre-written model, in that case, jump directly to Step 2). For defining the model we have to use the special layers (both CNN and RNN) defined in CNN_Module. Read the full documentation for that purpose [here for CNN Module](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/CNN%20Module%20Creation%20Guide.pdf) and
+[here for RNN/LSTM Module](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/RNN%2CLSTM%20Model%20Creation%20Guide.pdf).
 
 1. **For using just the CNN layers in architecture:**  
 One has to define the following important functions.
