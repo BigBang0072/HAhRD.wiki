@@ -89,7 +89,7 @@ Finally, after testing on the smaller dataset and with a lot of iteration on try
 1. https://github.com/grasseau/HAhRD/pull/9
 #### Documentation
 The documentation for using the Current Training Manager Interface is here:
-[Training Manager Configuration Guide: Currently in google drive](https://docs.google.com/document/d/15FbBn5jXr8jz0DnRyTM_fp23HDtfMVOqwqxthH-aELE/edit?usp=sharing)
+[Training Manager Configuration Guide](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/Training%20Manager_%20Configuration.pdf)
 
 ***
 ***
@@ -102,4 +102,4 @@ This is added in the following pull request:
 
 #### Documentation
 You can find the guide to make an RNN model in current framework using the following documentation
-[RNN Model Quick Start Guide: Currently in Google Drive](https://docs.google.com/document/d/1NYvHvY1AemNHVnChnjrPOtDKoQkxzqTEawpUaaVZjDE/edit?usp=sharing)
+[RNN Model Quick Start Guide](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/RNN%2CLSTM%20Model%20Creation%20Guide.pdf)
