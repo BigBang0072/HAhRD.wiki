@@ -57,11 +57,10 @@ The development of this module is covered in the following pull request.
 
 #### Documentation
 Here is the Quick Start guide for starting the training.  
-[CNN Module Quick Start Guide]  
-(https://github.com/BigBang0072/HAhRD/wiki/Training-Module-:-2-Steps-for-Training-a-model)  
+[CNN Module Quick Start Guide](https://github.com/BigBang0072/HAhRD/wiki/Training-Module-:-2-Steps-for-Training-a-model)  
 
 Now, for developing the full CNN model, follow the Guide here:
-[CNN Model Creation Guide](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/File%20Organization.pdf)
+[CNN Model Creation Guide](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/CNN%20Module%20Creation%20Guide.pdf)
 
 
 
