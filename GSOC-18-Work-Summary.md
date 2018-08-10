@@ -1,5 +1,5 @@
 ## Introduction
-It has been a very exciting journey to be a part of GSOC-2018, working for CERN on my favorite subjects Convolutional Neural Networks and Event Reconstruction in Particle Physics.  
+It has been a very exciting journey to be a part of GSOC-2018, working under the umbrella organization of CERN on [HAhRD](https://github.com/grasseau/HAhRD) (High-Performance Algorithm for HighResolution Detector) project run by LLR (Leprince-Ringuet Laboratory) under the CMS collaboration, on my favorite subjects Convolutional Neural Networks and Event Reconstruction in Particle Physics. I would like to give a vote of thanks to my mentors for guiding me through the project, without whose contribution none of this would have been possible. I would also like to thank my parents for everything they have done for me.  
 The main goal of this project was to develop a software pipeline for the full Event Reconstruction Task,
 which could be easily used as another tool by Physicist for this task.
 
