@@ -11,7 +11,7 @@ The full commit summary can be seen here on the final pull request in HAhRD repo
 In this log, I have tried to compile all the difficulties and the challenges faced during the coding
 phase and all the solution and workaround I found.
 Hope you will like it.
-[Experience Log: currently in Google drive.](https://docs.google.com/document/d/1rUC3jZLJnSAf4huCgdwQ8quANokDOirGtR1xmZO55Mg/edit?usp=sharing)
+[Experience Log](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/Problems%2CFaliure%20and%20Solutions_A%20Log.pdf)
 
 ***
 
