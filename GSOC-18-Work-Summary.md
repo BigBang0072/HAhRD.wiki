@@ -16,7 +16,7 @@ Hope you will like it.
 ***
 
 This task was divided into smaller modules to help the overall development process. You could see the overall development and the File Organization in the following documentation:  
-[File Organization: currently on Drive. We have to move it to repository](https://docs.google.com/document/d/1tlqRG2Mx7Mxu95XPSb4MFohzfg9iXXZEDrYJicvNS2c/edit?usp=sharing)
+[File Organization](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/File%20Organization.pdf)
 
 ## 1. Interpolation Module
 #### Code
