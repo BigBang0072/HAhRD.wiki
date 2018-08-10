@@ -17,7 +17,7 @@ One has to define the following important functions.
 This is the overall gist for defining the model and getting ready for training.
 
 ## Step 2: Starting the training
-Once the model architecture is defined, we have to configure the **training_manager.py** script for training. More information for the configuration of the training_manager could be found [here](https://docs.google.com/document/d/1brFB400sxZEeL3uH9lQcU1wAywkUVu37zHw90g65qis/edit?usp=sharing).
+Once the model architecture is defined, we have to configure the **training_manager.py** script for training. More information for the configuration of the training_manager could be found [here: Training Manager Configuration](https://github.com/BigBang0072/HAhRD/blob/master/GSOC18/Documentation/Training%20Manager_%20Configuration.pdf).
 
 Once the script is configured we are ready for launching the training. First, we have to navigate here:  
 `cd HAhRD/GSOC18/`  
