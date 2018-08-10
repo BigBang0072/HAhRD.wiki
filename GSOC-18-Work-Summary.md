@@ -3,6 +3,20 @@ It has been a very exciting journey to be a part of GSOC-2018, working under the
 The main goal of this project was to develop a software pipeline for the full Event Reconstruction Task,
 which could be easily used as another tool by Physicist for this task.
 
+## Making Test Training Run
+One could make a small training run on current development. For this we have added the sample detector data to the repository and the code is already set up to run the training. Please follow these steps for starting the training.  
+1. Clone the **official** HAhRD repository here by doing git clone:  
+`git clone https://github.com/grasseau/HAhRD.git`  
+2. Then install **tensorflow with version==1.8** (gpu version preferred but not mandatory)
+3. Also, **python==2.7.x** is required.
+4. Then install the **requirements.txt** in the official HAhRD repository in **HAhRD/GSOC18/** directory. 
+5. Finally, go the **HAhRD/GSOC18/** directory.
+6. Use the following command to run the training:  
+`python training_manager.py --mode=train`
+
+*Note:* The requirement mentioned above is just for running the training. It is not sufficient for running the interpolation module
+
+
 ## Commit Summary
 The full commit summary can be seen here on the final pull request in HAhRD repository:
 1. https://github.com/grasseau/HAhRD/pull/10/commits
