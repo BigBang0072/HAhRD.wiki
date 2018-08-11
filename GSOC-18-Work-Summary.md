@@ -14,7 +14,7 @@ One could make a small training run on current development. For this we have add
 6. Use the following command to run the training:  
 `python training_manager.py --mode=train`
 
-*Note:* The requirement mentioned above is just for running the training. It is not sufficient for running the interpolation module
+*Note:* The requirement mentioned above is just for running the training. It is not sufficient for running the interpolation module. Also, all the development are tested on a Linux machine, some features may be problematic for windows user like the directory structure.
 
 
 ## Commit Summary
