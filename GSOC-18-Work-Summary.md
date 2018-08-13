@@ -7,7 +7,7 @@ which could be easily used as another tool by Physicist for this task.
 One could make a small training run on current development. For this we have added the sample detector data to the repository and the code is already set up to run the training. Please follow these steps for starting the training.  
 1. Clone the **official** HAhRD repository here by doing git clone:  
 `git clone https://github.com/grasseau/HAhRD.git`  
-2. Then install **tensorflow with version==1.8** (gpu version preferred but not mandatory)
+2. Then install **tensorflow with version==1.8** (gpu version preferred currently)
 3. Also, **python==2.7.x** is required.
 4. Then install the **requirements.txt** in the official HAhRD repository in **HAhRD/GSOC18/** directory. 
 5. Finally, go the **HAhRD/GSOC18/** directory.
